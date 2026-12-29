@@ -47,6 +47,6 @@ with open("results.md", "w") as f:
         f.write("\n")
 json.dump(out, open("results.json", "w"), indent=1)
 print(f"wrote {len(out)} results")
-for r in out[:40]:
-    print(r["score"], "|", " / ".join(cands[r["id"]]["line1" if False else "line1"].replace("___", r["filler"]).split("\n")),
-          "/", cands[r["id"]]["line2"].replace("___", r["filler"]), "/", cands[r["id"]]["tail"])
+for r in out[:20]:
+    c = cands[r["id"]]
+    print(r["score"], "|", " / ".join(render(c, r["filler"])))

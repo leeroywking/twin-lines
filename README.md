@@ -54,6 +54,8 @@ All 92 templates that passed judging are in [`results.md`](results.md)
 pip install -r requirements.txt
 python gen.py 1050      # writes candidates_grammar.json
 python mine.py 900      # writes candidates.json (needs the NLTK Brown corpus)
+python make_batches.py  # writes all_candidates.json and batches/batch_N.txt
+# ...have a judge score each batch into judged/batch_N.json (see batches/JUDGE_PROMPT.md)...
 python collate.py       # merges judged/*.json into results.md and results.json
 ```
 
