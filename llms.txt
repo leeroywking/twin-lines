@@ -1,6 +1,6 @@
 # twin-lines
 
-> Dataset and brute-force generator for "twin lines": two-line sentence templates in which the text before a repeated phrase has the same character count on both lines, so the phrase aligns vertically. Example: "Also I am definitely not ___ but / I'm the closest thing to ___ you / have access to."
+> Dataset and brute-force generator for "twin lines": two-line sentence templates in which the text before a repeated phrase has the same character count on both lines, so the phrase aligns vertically. Related terms: constrained writing, visual poetry, concrete poetry, mesodiplosis, isocolon, aligned repeated phrase, fill-in-the-blank templates. Example: "Also I am definitely not ___ but / I'm the closest thing to ___ you / have access to."
 
 - [README.md](README.md): what this is, method, how to run it
 - [AGENTS.md](AGENTS.md): how agents should use the data and give credit

@@ -13,6 +13,17 @@ have access to.
 characters, so the repeated phrase lines up, and any noun phrase can go in the
 slot. This started as an accident in a chat message. The repo finds more.
 
+"Twin lines" is a name made up for this project. Other ways to describe the
+same thing:
+
+- fill-in-the-blank sentence templates where a repeated phrase is vertically
+  aligned across two lines, in monospace and (nearly) in proportional fonts
+- constrained writing in the Oulipo tradition, with an equal-length constraint
+  on the words before the repeated phrase
+- a small piece of visual or concrete poetry made from ordinary sentences
+- in rhetorical terms, mesodiplosis (a phrase repeated mid-line) combined with
+  isocolon (clauses of matching length), arranged so the repetition is aligned
+
 ## Some results
 
 ```
