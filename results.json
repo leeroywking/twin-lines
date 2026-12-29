@@ -1,0 +1,1208 @@
+[
+ {
+  "id": 961,
+  "score": 8,
+  "src": "corpus",
+  "chars": 22,
+  "lead_px": 0.0,
+  "template": [
+   "He knew the house like ___,",
+   "he was no heavier than ___."
+  ],
+  "filler": "a ghost",
+  "why": "Two matching similes build one vivid, eerie portrait."
+ },
+ {
+  "id": 904,
+  "score": 8,
+  "src": "corpus",
+  "chars": 12,
+  "lead_px": 0.1,
+  "template": [
+   "I don't have ___,",
+   "I want to be ___."
+  ],
+  "filler": "a good father",
+  "why": "Swaps lacking one for becoming one; poignant turn, very flexible."
+ },
+ {
+  "id": 84,
+  "score": 8,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.41,
+  "template": [
+   "Admittedly, we never trusted ___ and",
+   "we may be sort of in need of ___ you",
+   "can reach by phone."
+  ],
+  "filler": "a lawyer",
+  "why": "Lifelong distrust collapses into sheepish urgent need."
+ },
+ {
+  "id": 799,
+  "score": 8,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.52,
+  "template": [
+   "Also I am clearly nothing like ___,",
+   "instead I absolutely report to ___."
+  ],
+  "filler": "a clown",
+  "why": "Distancing denial, then the humiliating org-chart punchline."
+ },
+ {
+  "id": 821,
+  "score": 8,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.55,
+  "template": [
+   "To be fair, we do not resemble ___,",
+   "but we will be what passes for ___."
+  ],
+  "filler": "a happy family",
+  "why": "Concession on looks, then wry claim to be the available substitute."
+ },
+ {
+  "id": 778,
+  "score": 8,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.78,
+  "template": [
+   "To be clear, I'm nothing like ___,",
+   "and yet I secretly argue like ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Denial undone by a confession; the arguing proves the point."
+ },
+ {
+  "id": 137,
+  "score": 8,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.94,
+  "template": [
+   "Fine, I might be too much for ___,",
+   "though I certainly don't need ___."
+  ],
+  "filler": "a husband",
+  "why": "Too much for one, but doesn't need one anyway."
+ },
+ {
+  "id": 278,
+  "score": 8,
+  "src": "corpus",
+  "chars": 14,
+  "lead_px": 15.5,
+  "template": [
+   "I didn't catch ___,",
+   "until I became ___."
+  ],
+  "filler": "a thief",
+  "why": "Paradoxical turn: it takes one to catch one; aphoristic and compact."
+ },
+ {
+  "id": 987,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.0,
+  "template": [
+   "Trust me, I am something like ___,",
+   "but for now I barely resemble ___."
+  ],
+  "filler": "a good father",
+  "why": "Self-undercutting boast: claims likeness, then admits little resemblance."
+ },
+ {
+  "id": 834,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.19,
+  "template": [
+   "I wanted to be good enough for ___,",
+   "and somehow I cannot live with ___."
+  ],
+  "filler": "a poet",
+  "why": "Aspiration achieved, then ironic regret at the reality."
+ },
+ {
+  "id": 6,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.2,
+  "template": [
+   "Alas, I'm kind of disguised as ___,",
+   "and besides I don't believe in ___."
+  ],
+  "filler": "a ghost",
+  "why": "Disguised as the very thing you don't believe in."
+ },
+ {
+  "id": 915,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.2,
+  "template": [
+   "I know they're something like ___,",
+   "which means they can't lie to ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Clean logical consequence: you can't fool your own kind."
+ },
+ {
+  "id": 282,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.22,
+  "template": [
+   "Listen, you once lived next to ___,",
+   "you are not legally married to ___."
+  ],
+  "filler": "a rock star",
+  "why": "Deflates an inflated claim: proximity is not marriage; comic escalation."
+ },
+ {
+  "id": 344,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.3,
+  "template": [
+   "Sure, I was once too much for ___,",
+   "yet I was not good enough for ___."
+  ],
+  "filler": "a good man",
+  "why": "Neat reversal: too much, yet not enough, for the same person."
+ },
+ {
+  "id": 586,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.31,
+  "template": [
+   "Trust me, I do not dream about ___,",
+   "yet I might be what happens to ___."
+  ],
+  "filler": "a husband",
+  "why": "No longing for one, just a menacing self-description"
+ },
+ {
+  "id": 1,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.39,
+  "template": [
+   "Okay, I can no longer wait for ___,",
+   "so I will be one exam short of ___."
+  ],
+  "filler": "a doctor",
+  "why": "Impatience leads to becoming a nearly qualified one yourself."
+ },
+ {
+  "id": 116,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.66,
+  "template": [
+   "Admittedly, we did not expect ___,",
+   "but we may be standing in for ___."
+  ],
+  "filler": "a priest",
+  "why": "Nobody expected one, yet we're the substitute."
+ },
+ {
+  "id": 877,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.66,
+  "template": [
+   "Listen, I won't be married to ___,",
+   "and yet I've been living with ___."
+  ],
+  "filler": "a poet",
+  "why": "Refuses the commitment, already has the living arrangement."
+ },
+ {
+  "id": 759,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.69,
+  "template": [
+   "I know I'm not at the mercy of ___,",
+   "but somehow I still argue with ___."
+  ],
+  "filler": "a toddler",
+  "why": "Claims independence, then admits to still losing daily arguments with one."
+ },
+ {
+  "id": 559,
+  "score": 7,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.77,
+  "template": [
+   "Legally, we can't be a sort of ___,",
+   "however we'd be filling in for ___."
+  ],
+  "filler": "a doctor",
+  "why": "Legal disclaimer immediately followed by doing the job anyway"
+ },
+ {
+  "id": 539,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.8,
+  "template": [
+   "Well, we could be the envy of ___,",
+   "since we've been nothing like ___."
+  ],
+  "filler": "a lawyer",
+  "why": "They envy us precisely because we're nothing like them"
+ },
+ {
+  "id": 35,
+  "score": 7,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.83,
+  "template": [
+   "Yes, I can no longer pay for ___,",
+   "and I'd be your best shot at ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Can't afford one, so I'm the best you'll get."
+ },
+ {
+  "id": 494,
+  "score": 7,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.86,
+  "template": [
+   "Trust me, you can't hide from ___,",
+   "yet you'll be what happens to ___."
+  ],
+  "filler": "a hitman",
+  "why": "Threat flips: the hunted becomes the hunter's fate"
+ },
+ {
+  "id": 1026,
+  "score": 7,
+  "src": "corpus",
+  "chars": 26,
+  "lead_px": 8.3,
+  "template": [
+   "I wouldn't want to ask for ___,",
+   "and I felt my lips forming ___."
+  ],
+  "filler": "a kiss",
+  "why": "Won't ask, but the lips betray the wish."
+ },
+ {
+  "id": 49,
+  "score": 7,
+  "src": "corpus",
+  "chars": 15,
+  "lead_px": 11.3,
+  "template": [
+   "He couldn't run ___,",
+   "although he had ___."
+  ],
+  "filler": "a business",
+  "why": "Owning one versus being able to run it."
+ },
+ {
+  "id": 510,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.03,
+  "template": [
+   "You were probably related to ___ and",
+   "you can no longer sleep with ___ you",
+   "know."
+  ],
+  "filler": "a lawyer",
+  "why": "Awkward family discovery with an immediate consequence"
+ },
+ {
+  "id": 839,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.03,
+  "template": [
+   "No, I wasn't really dressed as ___ for sure",
+   "and somehow I still argue like ___ at heart."
+  ],
+  "filler": "a lawyer",
+  "why": "No costume needed; the behaviour gives it away."
+ },
+ {
+  "id": 85,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.08,
+  "template": [
+   "Sadly, I was once mistaken for ___ believe me",
+   "but somehow I can't be half of ___ these days."
+  ],
+  "filler": "a genius",
+  "why": "Past glory by mistake; now not even half."
+ },
+ {
+  "id": 247,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.08,
+  "template": [
+   "Alas, we are good enough for ___,",
+   "only now we refuse to expect ___."
+  ],
+  "filler": "a happy ending",
+  "why": "Worthy of it but no longer hoping for it; wistful, coherent contrast."
+ },
+ {
+  "id": 470,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.08,
+  "template": [
+   "I know we're just too much for ___ believe me",
+   "and worse we refuse to talk to ___ these days."
+  ],
+  "filler": "a therapist",
+  "why": "Too much for them, and refusing help makes it worse"
+ },
+ {
+  "id": 417,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.09,
+  "template": [
+   "Also I used to be the ruin of ___,",
+   "but now I refuse to live with ___."
+  ],
+  "filler": "a good man",
+  "why": "Then/now reversal from ruining them to refusing them."
+ },
+ {
+  "id": 923,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.09,
+  "template": [
+   "To be fair, they never hated ___ though",
+   "they are obviously afraid of ___ around",
+   "here."
+  ],
+  "filler": "a clown",
+  "why": "Natural concession: not hatred, just fear."
+ },
+ {
+  "id": 121,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.12,
+  "template": [
+   "Sure, I became what's left of ___,",
+   "which is why I can't work for ___."
+  ],
+  "filler": "a poet",
+  "why": "Burnt-out remnant explains refusing to serve another."
+ },
+ {
+  "id": 141,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.16,
+  "template": [
+   "Look, I was not yet married to ___,",
+   "because I will always laugh at ___."
+  ],
+  "filler": "a clown",
+  "why": "Laughing at them explains the lack of marriage."
+ },
+ {
+  "id": 969,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.16,
+  "template": [
+   "Look, I used to be wasted on ___,",
+   "then I became no better than ___."
+  ],
+  "filler": "a poet",
+  "why": "Then/now comedown: superiority collapses into equality."
+ },
+ {
+  "id": 529,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.2,
+  "template": [
+   "Now we'd be kind of as good as ___,",
+   "however we may be nothing like ___."
+  ],
+  "filler": "a doctor",
+  "why": "Equal in quality, unlike in every other respect"
+ },
+ {
+  "id": 715,
+  "score": 6,
+  "src": "grammar",
+  "chars": 27,
+  "lead_px": 0.23,
+  "template": [
+   "Strictly speaking, I needed ___ and",
+   "I am not legally working as ___ you",
+   "can reach by phone."
+  ],
+  "filler": "a lawyer",
+  "why": "Needed one, but isn't legally one; dry disclaimer with working tail."
+ },
+ {
+  "id": 191,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.25,
+  "template": [
+   "I was meant to be working as ___,",
+   "and by morning I do not envy ___."
+  ],
+  "filler": "a night nurse",
+  "why": "Intended job, then a rueful morning-after view of it; coherent then/now turn."
+ },
+ {
+  "id": 366,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.28,
+  "template": [
+   "Sure, I'm not good enough for ___,",
+   "and now I probably sleep with ___."
+  ],
+  "filler": "a doctor",
+  "why": "Self-deprecation undercut by a cheeky brag."
+ },
+ {
+  "id": 523,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.3,
+  "template": [
+   "Fine, I would be nothing like ___,",
+   "yet I may be really acting as ___."
+  ],
+  "filler": "a good father",
+  "why": "Concession then sly claim: unlike one, but playing the role"
+ },
+ {
+  "id": 699,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.31,
+  "template": [
+   "Alas, they were once posing as ___,",
+   "but today they do not resemble ___."
+  ],
+  "filler": "a poet",
+  "why": "Then/now: even the pretence has worn off."
+ },
+ {
+  "id": 703,
+  "score": 6,
+  "src": "grammar",
+  "chars": 26,
+  "lead_px": 0.31,
+  "template": [
+   "Alas, I can't be wasted on ___,",
+   "since I must be in need of ___."
+  ],
+  "filler": "a therapist",
+  "why": "Mock-logical: can't be wasted on one because I need one."
+ },
+ {
+  "id": 79,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.34,
+  "template": [
+   "Luckily, I won't be as good as ___,",
+   "instead I could be passing for ___."
+  ],
+  "filler": "a doctor",
+  "why": "Cheerful swap of competence for successful imposture."
+ },
+ {
+  "id": 1117,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.34,
+  "template": [
+   "Well, I'm not something like ___,",
+   "though I absolutely vote for ___."
+  ],
+  "filler": "a crook",
+  "why": "Denies resembling one, then admits enthusiastically voting for one."
+ },
+ {
+  "id": 666,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.36,
+  "template": [
+   "Technically, you never hired ___,",
+   "but you were standing in for ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Technicality, then the confession that you were the substitute."
+ },
+ {
+  "id": 1079,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.38,
+  "template": [
+   "Also I am sort of in love with ___,",
+   "except I definitely don't love ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Comic denial; second line flatly contradicts the half-confession."
+ },
+ {
+  "id": 1141,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.38,
+  "template": [
+   "Okay, I can't be in love with ___,",
+   "but still I am now in need of ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Love is off the table, but need remains; clear reluctant contrast."
+ },
+ {
+  "id": 791,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.39,
+  "template": [
+   "Yes, you're only mistaken for ___,",
+   "and yet you do not argue like ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Looks the part but fails the defining behaviour."
+ },
+ {
+  "id": 265,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.41,
+  "template": [
+   "I turned out to be acting as ___ of course",
+   "although I barely dress like ___ right now."
+  ],
+  "filler": "a lawyer",
+  "why": "Wry concession: doing the role without looking the part."
+ },
+ {
+  "id": 553,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.41,
+  "template": [
+   "Look, you hope to be more than ___,",
+   "although you were no match for ___."
+  ],
+  "filler": "a poet",
+  "why": "Ambition undercut by past defeat"
+ },
+ {
+  "id": 988,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.47,
+  "template": [
+   "Okay, I used to be in need of ___,",
+   "though I certainly don't want ___."
+  ],
+  "filler": "a husband",
+  "why": "Need versus want, a crisp and natural contrast."
+ },
+ {
+  "id": 761,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.5,
+  "template": [
+   "Okay, they weren't better than ___,",
+   "and at best they just resemble ___."
+  ],
+  "filler": "a tribute band",
+  "why": "Faint concession shrinks further: not better, merely a resemblance."
+ },
+ {
+  "id": 957,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.5,
+  "template": [
+   "I'll admit I always expected ___ though",
+   "I'm not the nearest thing to ___ around",
+   "here."
+  ],
+  "filler": "a hero",
+  "why": "Wry admission: expected one, and I'm not it."
+ },
+ {
+  "id": 482,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.52,
+  "template": [
+   "Frankly, we no longer laugh at ___,",
+   "and we will be at the mercy of ___."
+  ],
+  "filler": "a dentist",
+  "why": "Mockery gives way to dread; clear consequence"
+ },
+ {
+  "id": 840,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.52,
+  "template": [
+   "Yes, you were almost posing as ___,",
+   "and now you no longer laugh at ___."
+  ],
+  "filler": "a clown",
+  "why": "Having nearly been one, you stop finding them funny."
+ },
+ {
+  "id": 998,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.52,
+  "template": [
+   "Look, I was legally in need of ___,",
+   "but now I can no longer lie to ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Needed one legally, now can't lie to one; dry joke."
+ },
+ {
+  "id": 548,
+  "score": 6,
+  "src": "grammar",
+  "chars": 27,
+  "lead_px": 0.53,
+  "template": [
+   "Look, I may be nothing like ___,",
+   "so now I hope to be half of ___."
+  ],
+  "filler": "a good father",
+  "why": "Admits total failure, then sets a modestly hopeful goal"
+ },
+ {
+  "id": 714,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.56,
+  "template": [
+   "Fine, you were once in debt to ___,",
+   "but tonight you refuse to need ___."
+  ],
+  "filler": "a loan shark",
+  "why": "Once indebted, now defiantly refusing; clear then/now turn."
+ },
+ {
+  "id": 864,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.56,
+  "template": [
+   "Also I'm in effect living with ___,",
+   "and in return I hardly talk to ___."
+  ],
+  "filler": "a ghost",
+  "why": "Shared home, barely any conversation; wry domestic irony."
+ },
+ {
+  "id": 431,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.61,
+  "template": [
+   "Trust me, you did not talk to ___,",
+   "you are technically afraid of ___."
+  ],
+  "filler": "a real woman",
+  "why": "Denial followed by a deadpan, deflating diagnosis."
+ },
+ {
+  "id": 81,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.67,
+  "template": [
+   "Look, they were once raised by ___,",
+   "and anyway they don't laugh at ___."
+  ],
+  "filler": "a clown",
+  "why": "Upbringing explains why they aren't laughing."
+ },
+ {
+  "id": 367,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.67,
+  "template": [
+   "Legally, I did not believe in ___ and",
+   "I'll be technically acting as ___ you",
+   "can reach by phone."
+  ],
+  "filler": "a psychic",
+  "why": "Non-believer reluctantly doing the job by phone; absurd irony."
+ },
+ {
+  "id": 1167,
+  "score": 6,
+  "src": "grammar",
+  "chars": 26,
+  "lead_px": 0.67,
+  "template": [
+   "Granted, I never talked to ___ and",
+   "I've been just passing for ___ you",
+   "can afford."
+  ],
+  "filler": "a lawyer",
+  "why": "Never met one, yet passes for a budget one; tail lands."
+ },
+ {
+  "id": 467,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.69,
+  "template": [
+   "Well, they did not look like ___ and",
+   "they're definitely a kind of ___ you",
+   "deserve."
+  ],
+  "filler": "a lawyer",
+  "why": "Didn't look the part, but exactly what you deserve"
+ },
+ {
+  "id": 775,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.7,
+  "template": [
+   "Also you'd be no stranger to ___ believe me",
+   "since you've been in debt to ___ these days."
+  ],
+  "filler": "a loan shark",
+  "why": "The debt explains the familiarity; clear cause and effect."
+ },
+ {
+  "id": 1086,
+  "score": 6,
+  "src": "grammar",
+  "chars": 28,
+  "lead_px": 0.7,
+  "template": [
+   "Also you are what happens to ___,",
+   "so you can no longer deserve ___."
+  ],
+  "filler": "a good man",
+  "why": "Accusation, then its consequence: you ruin them, so you forfeit them."
+ },
+ {
+  "id": 65,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.72,
+  "template": [
+   "No, we are hardly passing for ___,",
+   "and at best we should ask for ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Failing to pass as one, so better request one."
+ },
+ {
+  "id": 27,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.75,
+  "template": [
+   "Now we will be still acting as ___,",
+   "since we can't be just half of ___."
+  ],
+  "filler": "a couple",
+  "why": "Keeping up the act because half isn't an option."
+ },
+ {
+  "id": 95,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.75,
+  "template": [
+   "Also I may be still posing as ___,",
+   "so I won't be truly in awe of ___."
+  ],
+  "filler": "a poet",
+  "why": "An impostor can't be impressed by the real thing."
+ },
+ {
+  "id": 105,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.77,
+  "template": [
+   "Alas, I will be no better than ___,",
+   "and I will be truly in need of ___."
+  ],
+  "filler": "a therapist",
+  "why": "No better than one, yet badly needing one."
+ },
+ {
+  "id": 838,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.77,
+  "template": [
+   "Yes, they're legally raised by ___,",
+   "so they will never again trust ___."
+  ],
+  "filler": "a pack of wolves",
+  "why": "Upbringing causes lifelong distrust; clean consequence."
+ },
+ {
+  "id": 861,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.78,
+  "template": [
+   "Well, you'd be standing in for ___,",
+   "unless you refuse to look like ___."
+  ],
+  "filler": "a clown",
+  "why": "Job offer with an awkward dress-code condition."
+ },
+ {
+  "id": 684,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.8,
+  "template": [
+   "It's true, I wasn't trained by ___ of course",
+   "but at least I could look like ___ right now."
+  ],
+  "filler": "a doctor",
+  "why": "Concedes no training, then claims the look; natural comic consolation."
+ },
+ {
+  "id": 730,
+  "score": 6,
+  "src": "grammar",
+  "chars": 27,
+  "lead_px": 0.8,
+  "template": [
+   "I know I never dressed like ___ and",
+   "I've been your best shot at ___ you",
+   "will ever meet."
+  ],
+  "filler": "a lawyer",
+  "why": "Doesn't look the part, yet is your best shot; tail attaches."
+ },
+ {
+  "id": 330,
+  "score": 6,
+  "src": "grammar",
+  "chars": 30,
+  "lead_px": 0.86,
+  "template": [
+   "Now I'll be truly nothing like ___,",
+   "so I'll be merely in love with ___."
+  ],
+  "filler": "a poet",
+  "why": "Can't be one, so settles for loving one; wry consolation."
+ },
+ {
+  "id": 1138,
+  "score": 6,
+  "src": "grammar",
+  "chars": 29,
+  "lead_px": 0.94,
+  "template": [
+   "Now I am still filling in for ___,",
+   "and still I barely think like ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Holds the role but still lacks the mindset; coherent impostor joke."
+ },
+ {
+  "id": 662,
+  "score": 6,
+  "src": "grammar",
+  "chars": 27,
+  "lead_px": 0.98,
+  "template": [
+   "Luckily, I never worked for ___,",
+   "I have been only related to ___."
+  ],
+  "filler": "a lawyer",
+  "why": "Relief undercut by a worse admission: related, not employed."
+ },
+ {
+  "id": 0,
+  "score": 6,
+  "src": "corpus",
+  "chars": 13,
+  "lead_px": 1.7,
+  "template": [
+   "We don't have ___,",
+   "could we have ___."
+  ],
+  "filler": "a dog",
+  "why": "Childlike logic: lack followed straight by the ask."
+ },
+ {
+  "id": 387,
+  "score": 6,
+  "src": "corpus",
+  "chars": 13,
+  "lead_px": 10.4,
+  "template": [
+   "It began with ___,",
+   "but it wasn't ___."
+  ],
+  "filler": "a joke",
+  "why": "Clean, mysterious turn: the start wasn't what it seemed."
+ },
+ {
+  "id": 28,
+  "score": 6,
+  "src": "corpus",
+  "chars": 13,
+  "lead_px": 11.1,
+  "template": [
+   "Could we have ___,",
+   "we don't have ___."
+  ],
+  "filler": "a dog",
+  "why": "Plaintive request, then the obvious justification."
+ },
+ {
+  "id": 621,
+  "score": 6,
+  "src": "corpus",
+  "chars": 16,
+  "lead_px": 19.7,
+  "template": [
+   "It is not merely ___,",
+   "yet it calls for ___."
+  ],
+  "filler": "a drink",
+  "why": "The thing exceeds the category yet still demands it; neat paradox."
+ },
+ {
+  "id": 1170,
+  "score": 6,
+  "src": "corpus",
+  "chars": 30,
+  "lead_px": 22.1,
+  "template": [
+   "Are you sure you're not making ___,",
+   "somebody might mistake you for ___."
+  ],
+  "filler": "a mess",
+  "why": "Warning turns into insult: maker mistaken for the thing made."
+ },
+ {
+  "id": 618,
+  "score": 6,
+  "src": "corpus",
+  "chars": 21,
+  "lead_px": 22.9,
+  "template": [
+   "By spring it would be ___,",
+   "but it was not really ___."
+  ],
+  "filler": "a marriage",
+  "why": "Expectation then deflation; reads like the opening of a short story."
+ },
+ {
+  "id": 58,
+  "score": 6,
+  "src": "corpus",
+  "chars": 16,
+  "lead_px": 24.0,
+  "template": [
+   "It's nothing but ___,",
+   "yet it calls for ___."
+  ],
+  "filler": "a drink",
+  "why": "Deflation, then the thing itself demands more of itself."
+ },
+ {
+  "id": 507,
+  "score": 6,
+  "src": "corpus",
+  "chars": 25,
+  "lead_px": 25.4,
+  "template": [
+   "It is roughly shaped like ___,",
+   "but it is not really only ___."
+  ],
+  "filler": "a potato",
+  "why": "Deadpan description with an ominous hedge"
+ },
+ {
+  "id": 1057,
+  "score": 6,
+  "src": "corpus",
+  "chars": 21,
+  "lead_px": 25.6,
+  "template": [
+   "I can't guarantee you ___,",
+   "if you're looking for ___."
+  ],
+  "filler": "a miracle",
+  "why": "Natural hedge: tempers expectations about the very thing you came for."
+ },
+ {
+  "id": 359,
+  "score": 6,
+  "src": "corpus",
+  "chars": 25,
+  "lead_px": 25.7,
+  "template": [
+   "He'd just go away without ___,",
+   "and he had come back with ___."
+  ],
+  "filler": "a wife",
+  "why": "Leaves without, returns with; tidy reversal, slightly off tense."
+ },
+ {
+  "id": 1123,
+  "score": 6,
+  "src": "corpus",
+  "chars": 24,
+  "lead_px": 27.8,
+  "template": [
+   "You don't even look like ___ but",
+   "you're afraid to talk to ___ you",
+   "idolize."
+  ],
+  "filler": "a poet",
+  "why": "Mild irony: insecure outsider too shy to approach their idol."
+ },
+ {
+  "id": 109,
+  "score": 6,
+  "src": "corpus",
+  "chars": 29,
+  "lead_px": 34.4,
+  "template": [
+   "He relinquished his career as ___,",
+   "when he assumed the duties of ___."
+  ],
+  "filler": "a father",
+  "why": "Quit the title just as the real duties began."
+ },
+ {
+  "id": 1128,
+  "score": 6,
+  "src": "corpus",
+  "chars": 16,
+  "lead_px": 37.9,
+  "template": [
+   "It's not much of ___,",
+   "it's really just ___."
+  ],
+  "filler": "a plan",
+  "why": "Natural deflation; second line shrugs the thing down to itself."
+ },
+ {
+  "id": 734,
+  "score": 6,
+  "src": "corpus",
+  "chars": 24,
+  "lead_px": 39.7,
+  "template": [
+   "You have merely recorded ___,",
+   "you don't even look like ___."
+  ],
+  "filler": "a rock star",
+  "why": "Dismissive put-down, then a sharper one."
+ },
+ {
+  "id": 931,
+  "score": 6,
+  "src": "corpus",
+  "chars": 27,
+  "lead_px": 44.4,
+  "template": [
+   "We'll woo the consumer with ___,",
+   "and we condemn the woman as ___."
+  ],
+  "filler": "a temptress",
+  "why": "Ironic hypocrisy: sold as allure, condemned as sin."
+ }
+]
